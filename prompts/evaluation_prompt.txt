@@ -1,0 +1,22 @@
+Evaluate the student's answer.
+
+Question:
+{question}
+
+Correct Context:
+{context}
+
+Student Answer:
+{answer}
+
+Return:
+
+Score (0-10)
+
+Strengths
+
+Mistakes
+
+Correct Answer
+
+Suggestions for Improvement

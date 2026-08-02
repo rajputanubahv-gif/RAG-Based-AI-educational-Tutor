@@ -1,0 +1,12 @@
+Summarize the following content.
+
+Context:
+{context}
+
+Requirements:
+
+- Use simple language.
+- Keep important facts.
+- Use headings.
+- Use bullet points.
+- End with three key takeaways.

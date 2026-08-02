@@ -1,0 +1,12 @@
+Generate a quiz from the following context.
+
+Context:
+{context}
+
+Requirements:
+
+- Create {num_questions} multiple-choice questions.
+- Four options per question.
+- Only one correct answer.
+- Give the correct answer after every question.
+- Include a short explanation for the correct answer.

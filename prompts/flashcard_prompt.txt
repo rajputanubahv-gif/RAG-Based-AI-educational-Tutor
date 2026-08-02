@@ -1,0 +1,14 @@
+Create flashcards from the following context.
+
+Context:
+{context}
+
+Generate:
+
+Front:
+<Question>
+
+Back:
+<Answer>
+
+Keep answers short and easy to remember.
